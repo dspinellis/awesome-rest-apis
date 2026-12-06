@@ -66,6 +66,7 @@ or with any modern programming language, for example with Python's
 ## Medicine
 
 ## Software Development
+- [Giky API Model Catalog](https://gikyapi.com/docs/#section-3) - Returns model parameters, USD rates, and availability for image and video generation; [example](https://gikyapi.com/api/catalog). No auth, HTTPS.
 - [JSONPlaceholder](https://jsonplaceholder.typicode.com/) - Fake Online REST API for Testing and Prototyping; [Example: 100 Fake Posts](https://jsonplaceholder.typicode.com/posts)
 
 ## Sports
