@@ -40,6 +40,7 @@ or with any modern programming language, for example with Python's
 
 ## Business and finance
 - [aikstockdata](https://aikstockdata.com/en/api) - Korean listed-company closing prices, DART filings and earnings from periodic filings as static JSON files; [example](https://aikstockdata.com/data/public/index.json). No auth, HTTPS.
+- [AllRatesToday](https://allratestoday.com/migrate/) - Daily European Central Bank reference exchange rates for about 30 currencies, re-based to any of them; [example](https://allratestoday.com/api/compat/frankfurter/latest?base=USD). No auth, HTTPS, CORS.
 - [Cambio Uruguay](https://api.cambio-uruguay.com/api-docs) - Buy and sell exchange rates published by Uruguayan exchange houses and banks, with historical series and branch metadata; [example](https://api.cambio-uruguay.com/).
 - [CoinPaprika](https://api.coinpaprika.com/) - Cryptocurrency market data for 12,000+ cryptocurrencies and 350+ exchanges, including current prices, volume, market cap, and global market statistics; [example](https://api.coinpaprika.com/v1/tickers/btc-bitcoin). No auth, HTTPS, CORS.
 
