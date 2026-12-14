@@ -64,6 +64,7 @@ or with any modern programming language, for example with Python's
 
 
 ## Medicine
+- [Health Vietnam](https://healthvietnam.com/en/ai-agent) - Open multilingual evidence-based health reference API, medical knowledge graph, and clinical calculators; [example](https://healthvietnam.com/api/search.json?q=diabetes).
 
 ## Software Development
 - [JSONPlaceholder](https://jsonplaceholder.typicode.com/) - Fake Online REST API for Testing and Prototyping; [Example: 100 Fake Posts](https://jsonplaceholder.typicode.com/posts)
