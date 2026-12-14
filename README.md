@@ -66,6 +66,7 @@ or with any modern programming language, for example with Python's
 ## Medicine
 
 ## Software Development
+- [GrexLabs](https://grexlabs.in) - OpenAI-compatible LLM API gateway routing 304 models from 25 labs through one endpoint, with 21 keyless free models and pay-as-you-go pricing.
 - [JSONPlaceholder](https://jsonplaceholder.typicode.com/) - Fake Online REST API for Testing and Prototyping; [Example: 100 Fake Posts](https://jsonplaceholder.typicode.com/posts)
 
 ## Sports
