@@ -40,6 +40,7 @@ or with any modern programming language, for example with Python's
 
 ## Business and finance
 - [aikstockdata](https://aikstockdata.com/en/api) - Korean listed-company closing prices, DART filings and earnings from periodic filings as static JSON files; [example](https://aikstockdata.com/data/public/index.json). No auth, HTTPS.
+- [Bitpont](https://www.bitpont.com/help/ai-agents/browse-directional-swap-markets/) - Find cryptocurrency swap pairs by network, token address and trade direction, with token decimals and links to the corresponding markets; [example](https://www.bitpont.com/api/v1/agent/discovery/swap-pairs?network=aptos).
 - [Cambio Uruguay](https://api.cambio-uruguay.com/api-docs) - Buy and sell exchange rates published by Uruguayan exchange houses and banks, with historical series and branch metadata; [example](https://api.cambio-uruguay.com/).
 - [CoinPaprika](https://api.coinpaprika.com/) - Cryptocurrency market data for 12,000+ cryptocurrencies and 350+ exchanges, including current prices, volume, market cap, and global market statistics; [example](https://api.coinpaprika.com/v1/tickers/btc-bitcoin). No auth, HTTPS, CORS.
 
