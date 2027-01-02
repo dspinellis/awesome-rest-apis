@@ -73,6 +73,8 @@ or with any modern programming language, for example with Python's
 
 ## Transport
 
+- [Shelf Travel](https://github.com/CYSCYS14/seoulshelf-mcp) - Free read-only travel itinerary and cost API for South Korea and 73 cities in 21 countries: day-by-day plans with stops, opening hours, travel times and cost breakdowns, with an OpenAPI 3.1 description; [example](https://tripshelf.pages.dev/api/open/courses?place=Tokyo&lang=en)
+
 <!--ENTRIES-END-->
 
 
